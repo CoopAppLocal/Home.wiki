@@ -1,5 +1,3 @@
-Guia do Motorista 🚗
-
 Este guia foi criado para orientar os motoristas cooperados da CoopAppLocal. Aqui você encontra tudo o que precisa saber para rodar com a gente e aproveitar ao máximo os benefícios de ser parte da cooperativa.
 
 1. Como se tornar cooperado
