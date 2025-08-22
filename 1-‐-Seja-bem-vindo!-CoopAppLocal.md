@@ -1,4 +1,7 @@
-Bem-vindo ao repositório oficial da CoopAppLocal, a cooperativa de transporte por aplicativo que coloca motoristas e passageiros em primeiro lugar.
+Bem-vindo ao repositório oficial da CoopAppLocal (nossa home wiki), a cooperativa de transporte por aplicativo que coloca motoristas e passageiros em primeiro lugar.
+
+Aqui o estatuto da cooperativa é público. Estando no github.com qualquer pessoa pode acessar e ler a hora que desejar.  A transparência da cooperativa é apresentada em cada detalhe que, a cada dia, não apenas falamos,  mas traduzimos em ações práticas e disponibilizadas a todos que tenham interesse na CoopAppLocal
+
 
 Quem Somos
 
