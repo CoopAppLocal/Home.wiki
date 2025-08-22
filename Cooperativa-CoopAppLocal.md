@@ -1,5 +1,3 @@
-CoopAppLocal 🚖
-
 Bem-vindo ao repositório oficial da CoopAppLocal, a cooperativa de transporte por aplicativo que coloca motoristas e passageiros em primeiro lugar.
 
 Quem Somos
