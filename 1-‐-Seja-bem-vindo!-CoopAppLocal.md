@@ -14,6 +14,8 @@ Taxa 0% para motoristas - Tudo que os passageiros pagam, descontados os custos o
 
 Taxa fixa de 10% para [passageiros](https://github.com/CoopAppLocal/Home/wiki/3-%E2%80%90-Guia-do-Passageiro) - a menor taxa do mercado, garantindo mais ganhos para o motorista e preços acessíveis para o passageiro.
 
+**login&senha** - cada motorista cooperado tem acesso ao banco da cooperativa **CoopAppLocal** para print de saldo e extrato. Não tem acesso a saque.
+
 Gestão Cooperativa – decisões tomadas de forma democrática, onde cada cooperado tem voz e 1 voto.
 
 Atendimento Local – suporte próximo e personalizado, porque sabemos que cada cidade tem sua realidade.
@@ -22,7 +24,7 @@ Valorização do Passageiro – viagens mais seguras, pois só motoristas cooper
 
 Dinheiro que Fica na Cidade – o valor gerado circula na economia local e fortalece a comunidade.
 
-**login&senha** - cada motorista cooperado tem acesso ao banco da cooperativa **CoopAppLocal** para print de saldo e extrato. Não tem acesso a saque.
+
 
 **Nossa Visão**
 
