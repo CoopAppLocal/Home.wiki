@@ -2,13 +2,13 @@ Bem-vindo ao repositório oficial de [perguntas&respostas](https://github.com/Co
 
 Aqui o [estatuto da cooperativa](https://github.com/CoopAppLocal/Home/wiki/4-%E2%80%90-Estatuto-da-CoopAppLocal) é público. Estando no **github.com** qualquer pessoa pode acessar e ler na hora que desejar. A transparência da cooperativa é apresentada em cada detalhe que, a cada dia, não apenas falamos, mas traduzimos em ações práticas e disponibilizadas a todos que tenham interesse na **CoopAppLocal**.
 
-Quem Somos
+**Quem Somos**
 
 A **CoopAppLocal** é uma cooperativa de transporte individual criada por [motoristas](https://github.com/CoopAppLocal/Home/wiki/2-%E2%80%90-Guia-do-Motorista), sem investimento externo, para oferecer uma alternativa justa, transparente e sustentável no setor de mobilidade urbana.
 
 Somos movidos por um princípio simples: 👉 os motoristas são donos do próprio trabalho, e não apenas “prestadores de serviço”.
 
-Nossos Diferenciais
+**Nossos Diferenciais**
 
 Taxa 0% para motoristas - Tudo que os passageiros pagam, descontados os custos operacionais,  são repassados aos motoristas.  A cooperativa **CoopAppLocal** é sem fins lucrativos e todos os gastos da cooperativa são a preços de custos para os motoristas.
 
@@ -22,8 +22,8 @@ Valorização do Passageiro – viagens mais seguras, pois só motoristas cooper
 
 Dinheiro que Fica na Cidade – o valor gerado circula na economia local e fortalece a comunidade.
 
-**login&senha**- Cada motorista cooperado tem acesso ao banco da cooperativa **CoopAppLocal** para print de saldo e extrato. Não tem acesso a saque.
+**login&senha** - cada motorista cooperado tem acesso ao banco da cooperativa **CoopAppLocal** para print de saldo e extrato. Não tem acesso a saque.
 
-Nossa Visão
+**Nossa Visão**
 
 Ser referência nacional e até mesmo internacional em mobilidade por aplicativo, mostrando que é possível unir tecnologia, justiça e comunidade em um mesmo modelo de negócio.
