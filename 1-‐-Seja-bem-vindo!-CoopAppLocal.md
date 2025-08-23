@@ -1,16 +1,16 @@
-Bem-vindo ao repositório oficial de [perguntas&respostas](https://github.com/CoopAppLocal/Home/wiki/5-%E2%80%90-Perguntas-e-respostas-frequentes) da CoopAppLocal (nossa **home/wiki**), a cooperativa de transporte por aplicativo que coloca motoristas e passageiros em primeiro lugar.
+Bem-vindo ao repositório oficial de [perguntas&respostas](https://github.com/CoopAppLocal/Home/wiki/5-%E2%80%90-Perguntas-e-respostas-frequentes) da **CoopAppLocal** (nossa **home/wiki**), a cooperativa de transporte por aplicativo que coloca motoristas e passageiros em primeiro lugar.
 
-Aqui o [estatuto da cooperativa](https://github.com/CoopAppLocal/Home/wiki/4-%E2%80%90-Estatuto-da-CoopAppLocal) é público. Estando no **github.com** qualquer pessoa pode acessar e ler na hora que desejar. A transparência da cooperativa é apresentada em cada detalhe que, a cada dia, não apenas falamos, mas traduzimos em ações práticas e disponibilizadas a todos que tenham interesse na CoopAppLocal
+Aqui o [estatuto da cooperativa](https://github.com/CoopAppLocal/Home/wiki/4-%E2%80%90-Estatuto-da-CoopAppLocal) é público. Estando no **github.com** qualquer pessoa pode acessar e ler na hora que desejar. A transparência da cooperativa é apresentada em cada detalhe que, a cada dia, não apenas falamos, mas traduzimos em ações práticas e disponibilizadas a todos que tenham interesse na **CoopAppLocal**.
 
 Quem Somos
 
-A CoopAppLocal é uma cooperativa de transporte individual criada por [motoristas](https://github.com/CoopAppLocal/Home/wiki/2-%E2%80%90-Guia-do-Motorista), sem investimento externo, para oferecer uma alternativa justa, transparente e sustentável no setor de mobilidade urbana.
+A **CoopAppLocal** é uma cooperativa de transporte individual criada por [motoristas](https://github.com/CoopAppLocal/Home/wiki/2-%E2%80%90-Guia-do-Motorista), sem investimento externo, para oferecer uma alternativa justa, transparente e sustentável no setor de mobilidade urbana.
 
 Somos movidos por um princípio simples: 👉 os motoristas são donos do próprio trabalho, e não apenas “prestadores de serviço”.
 
 Nossos Diferenciais
 
-Taxa 0% para motoristas - Tudo que o passageiros pagam, descontados os custos operacionais,  são repassados aos motoristas.  A cooperativa CoopAppLocal é sem fins lucrativos e tudo é aplicado a preços de custos.
+Taxa 0% para motoristas - Tudo que os passageiros pagam, descontados os custos operacionais,  são repassados aos motoristas.  A cooperativa **CoopAppLocal** é sem fins lucrativos e todos os gastos da cooperativa são a preços de custos para os motoristas.
 
 Taxa fixa de 10% para [passageiros](https://github.com/CoopAppLocal/Home/wiki/3-%E2%80%90-Guia-do-Passageiro) - a menor taxa do mercado, garantindo mais ganhos para o motorista e preços acessíveis para o passageiro.
 
