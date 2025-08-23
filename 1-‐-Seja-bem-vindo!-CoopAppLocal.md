@@ -25,16 +25,3 @@ Dinheiro que Fica na Cidade – o valor gerado circula na economia local e forta
 Nossa Visão
 
 Ser referência nacional em mobilidade por aplicativo, mostrando que é possível unir tecnologia, justiça e comunidade em um mesmo modelo de negócio.
-
-Como Participar
-
-Motoristas: entre em contato para saber como se tornar cooperado.
-https://github.com/CoopAppLocal/Home/wiki/2-%E2%80%90-Guia-do-Motorista
-
-Passageiros: baixe nosso app
-(https://github.com/CoopAppLocal/Home/wiki/3-%E2%80%90-Guia-do-Passageiro)
-
-Acesse o estatuto da CoopAppLocal - (https://github.com/CoopAppLocal/Home/wiki/4-%E2%80%90-Estatuto-da-CoopAppLocal)
-
-
-Colocamos Perguntas e respostas frequente aqui: (https://github.com/CoopAppLocal/Home/wiki/5-%E2%80%90-Perguntas-e-respostas-frequentes)
