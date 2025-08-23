@@ -10,18 +10,18 @@ Somos movidos por um princípio simples: 👉 os motoristas são donos do própr
 
 Nossos Diferenciais
 
-Taxa 100% para motoristas - Tudo que o passageiros pagam, descontados os custos operacionais,  são repassados aos motoristas.  A cooperativa CoopAppLocal é sem fins lucrativos e tudo é aplicado a preços de custos.
+Taxa 0% para motoristas - Tudo que o passageiros pagam, descontados os custos operacionais,  são repassados aos motoristas.  A cooperativa CoopAppLocal é sem fins lucrativos e tudo é aplicado a preços de custos.
 
-Taxa Justa de 10% para passageiros – a menor taxa do mercado, garantindo mais ganhos para o motorista e preços acessíveis para o passageiro.
+Taxa fixa de 10% para passageiros – a menor taxa do mercado, garantindo mais ganhos para o motorista e preços acessíveis para o passageiro.
 
-Gestão Cooperativa – decisões tomadas de forma democrática, onde cada associado tem voz e voto.
+Gestão Cooperativa – decisões tomadas de forma democrática, onde cada cooperado tem voz e 1 voto.
 
 Atendimento Local – suporte próximo e personalizado, porque sabemos que cada cidade tem sua realidade.
 
-Valorização do Passageiro – viagens seguras, motoristas parceiros e foco no bom atendimento.
+Valorização do Passageiro – viagens mais seguras, pois só motoristas cooperados realizam o bom atendimento.
 
 Dinheiro que Fica na Cidade – o valor gerado circula na economia local e fortalece a comunidade.
 
 Nossa Visão
 
-Ser referência nacional em mobilidade por aplicativo, mostrando que é possível unir tecnologia, justiça e comunidade em um mesmo modelo de negócio.
+Ser referência nacional e até mesmo internacional em mobilidade por aplicativo, mostrando que é possível unir tecnologia, justiça e comunidade em um mesmo modelo de negócio.
