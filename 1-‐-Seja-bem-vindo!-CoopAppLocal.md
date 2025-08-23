@@ -1,4 +1,4 @@
-CNPJ:60.026.174/0001-55 Cooperativa de Transporte Individual Ltda- **CoopAppLocal**
+CNPJ:60.026.174/0001-55 Cooperativa de Transporte Individual Ltda - **CoopAppLocal**
 
 Bem-vindo ao repositório oficial de [perguntas&respostas](https://github.com/CoopAppLocal/Home/wiki/5-%E2%80%90-Perguntas-e-respostas-frequentes) da **CoopAppLocal** (nossa **home/wiki**), a cooperativa de transporte por aplicativo que coloca motoristas e passageiros em primeiro lugar.
 
