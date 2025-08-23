@@ -1,4 +1,4 @@
-Bem-vindo ao repositório oficial de [perguntas&respostas](https://github.com/CoopAppLocal/Home/wiki/5-%E2%80%90-Perguntas-e-respostas-frequentes) da CoopAppLocal (nossa **home wiki**), a cooperativa de transporte por aplicativo que coloca motoristas e passageiros em primeiro lugar.
+Bem-vindo ao repositório oficial de [perguntas&respostas](https://github.com/CoopAppLocal/Home/wiki/5-%E2%80%90-Perguntas-e-respostas-frequentes) da CoopAppLocal (nossa **home/wiki**), a cooperativa de transporte por aplicativo que coloca motoristas e passageiros em primeiro lugar.
 
 Aqui o [estatuto da cooperativa](https://github.com/CoopAppLocal/Home/wiki/4-%E2%80%90-Estatuto-da-CoopAppLocal) é público. Estando no **github.com** qualquer pessoa pode acessar e ler na hora que desejar. A transparência da cooperativa é apresentada em cada detalhe que, a cada dia, não apenas falamos, mas traduzimos em ações práticas e disponibilizadas a todos que tenham interesse na CoopAppLocal
 
