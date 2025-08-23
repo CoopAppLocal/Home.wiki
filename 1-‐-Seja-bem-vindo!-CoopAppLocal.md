@@ -18,7 +18,7 @@ Taxa fixa de 10% para [passageiros](https://github.com/CoopAppLocal/Home/wiki/3-
 
 Gestão financeira transparente - cada motorista cooperado tem acesso de **login&senha** na conta corrente do banco da cooperativa para print de saldo e extrato, na hora que quiser, no seu celular, do movimento total da cooperativa **CoopAppLocal**. O cooperado não realiza saque na conta da cooperativa,  apenas na sua conta. 
 
-Gestão Cooperativa – decisões tomadas de forma democrática, onde cada cooperado tem voz e 1 voto.
+Gestão Cooperativa – decisões tomadas de forma democrática, sempre em assembleias, onde cada cooperado tem voz e 1 voto. Não existem surpresas nos valores a serem pagos: R$/km, R$/minutos, calote,  cancelamento,  dinâmica, etc.
 
 Atendimento Local – suporte próximo e personalizado, porque sabemos que cada cidade tem sua realidade.
 
