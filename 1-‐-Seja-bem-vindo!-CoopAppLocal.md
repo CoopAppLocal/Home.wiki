@@ -4,7 +4,7 @@ Aqui o [estatuto da cooperativa](https://github.com/CoopAppLocal/Home/wiki/4-%E2
 
 Quem Somos
 
-A CoopAppLocal é uma cooperativa de transporte individual criada por motoristas, sem investimento externo, para oferecer uma alternativa justa, transparente e sustentável no setor de mobilidade urbana.
+A CoopAppLocal é uma cooperativa de transporte individual criada por [[motoristas](https://github.com/CoopAppLocal/Home/wiki/2-%E2%80%90-Guia-do-Motorista), sem investimento externo, para oferecer uma alternativa justa, transparente e sustentável no setor de mobilidade urbana.
 
 Somos movidos por um princípio simples: 👉 os motoristas são donos do próprio trabalho, e não apenas “prestadores de serviço”.
 
