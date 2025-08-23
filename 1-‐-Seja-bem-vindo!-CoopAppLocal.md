@@ -22,6 +22,8 @@ Valorização do Passageiro – viagens mais seguras, pois só motoristas cooper
 
 Dinheiro que Fica na Cidade – o valor gerado circula na economia local e fortalece a comunidade.
 
+**login&senha**- Cada motorista cooperado tem acesso ao banco da cooperativa **CoopAppLocal** para print de saldo e extrato. Não tem acesso a saque.
+
 Nossa Visão
 
 Ser referência nacional e até mesmo internacional em mobilidade por aplicativo, mostrando que é possível unir tecnologia, justiça e comunidade em um mesmo modelo de negócio.
