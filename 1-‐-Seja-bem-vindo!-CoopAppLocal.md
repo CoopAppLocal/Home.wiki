@@ -12,7 +12,7 @@ Nossos Diferenciais
 
 Taxa 0% para motoristas - Tudo que o passageiros pagam, descontados os custos operacionais,  são repassados aos motoristas.  A cooperativa CoopAppLocal é sem fins lucrativos e tudo é aplicado a preços de custos.
 
-Taxa fixa de 10% para [passageiros] [–](https://github.com/CoopAppLocal/Home/wiki/3-%E2%80%90-Guia-do-Passageiro) a menor taxa do mercado, garantindo mais ganhos para o motorista e preços acessíveis para o passageiro.
+Taxa fixa de 10% para [passageiros](https://github.com/CoopAppLocal/Home/wiki/3-%E2%80%90-Guia-do-Passageiro) - a menor taxa do mercado, garantindo mais ganhos para o motorista e preços acessíveis para o passageiro.
 
 Gestão Cooperativa – decisões tomadas de forma democrática, onde cada cooperado tem voz e 1 voto.
 
