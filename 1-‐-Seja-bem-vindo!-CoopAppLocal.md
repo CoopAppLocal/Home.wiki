@@ -22,7 +22,7 @@ Atendimento Local – suporte próximo e personalizado, porque sabemos que cada 
 
 Valorização do Passageiro – viagens mais seguras, pois só motoristas cooperados realizam o bom atendimento.
 
-Dinheiro que Fica na Cidade – o valor gerado circula na economia local e fortalece a comunidade.
+Dinheiro que Fica na Cidade – o valor gerado circula na economia local e fortalece a comunidade. O imposto fica no **Brasil**.
 
 
 
