@@ -3,6 +3,7 @@ CNPJ:60.026.174/0001-55 Cooperativa de Transporte Individual Ltda - **CoopAppLoc
 Bem-vindo ao repositório oficial de [perguntas&respostas](https://github.com/CoopAppLocal/Home/wiki/5-%E2%80%90-Perguntas-e-respostas-frequentes) da **CoopAppLocal** (nossa **home/wiki**), a cooperativa de transporte por aplicativo que coloca motoristas e passageiros em primeiro lugar.
 
 Aqui o [estatuto da cooperativa](https://github.com/CoopAppLocal/Home/wiki/4-%E2%80%90-Estatuto-da-CoopAppLocal) é público. Estando no **github.com** qualquer pessoa pode acessar e ler na hora que desejar. A transparência da cooperativa é apresentada em cada detalhe que, a cada dia, não apenas falamos, mas traduzimos em ações práticas e disponibilizadas a todos que tenham interesse na **CoopAppLocal**.
+Além do estatuto temos também o [regimento interno]() onde você poderá verificar tudo que foi decidido em assembleias e que ainda não foi transferido para o estatuto que se encontra aprovado na prefeitura. Todas as regras que valem para a CoopAppLocal estão aqui de forma publica para todos.
 
 **Quem Somos**
 
