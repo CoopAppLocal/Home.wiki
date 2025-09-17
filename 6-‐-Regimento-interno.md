@@ -1,4 +1,6 @@
 [regimento_interno_CoopAppLocal_Wiki.md](https://github.com/user-attachments/files/22394618/regimento_interno_CoopAppLocal_Wiki.md)
+
+
 Regimento Interno da Cooperativa CoopAppLocal
 
 Aprovado na Assembleia Geral Extraordinária de 11 de setembro de 2025.
