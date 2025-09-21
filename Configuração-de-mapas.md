@@ -12,16 +12,18 @@ Você deve escolher **apenas um deles** (Waze ou Google Maps).
 ## Passo a Passo
 
 ### 1. Acesse as configurações
+Abra o aplicativo de motorista CoopAppLocal, vá até o menu lateral e clique em **Configurações**. 
+
 <img src="https://github.com/user-attachments/assets/24d49956-56ef-4514-9fda-22830234dabf" alt="Configurações" width="200"/>
 
-Abra o aplicativo de motorista CoopAppLocal, vá até o menu lateral e clique em **Configurações**.  
+ 
 
 ---
 
 ### 2. Ajuste as opções de mapa/GPS
-<img src="(https://github.com/user-attachments/assets/c03c036a-1f00-426c-96c3-756c2d326425)" alt="Mapa/GPS" width="200"/>
+Na tela de **Configurações**, localize a seção **Funções Mapa/GPS**. Você verá três opções principais:
 
-Na tela de **Configurações**, localize a seção **Funções Mapa/GPS**. Você verá três opções principais:  
+<img src="https://github.com/user-attachments/assets/c03c036a-1f00-426c-96c3-756c2d326425" alt="Mapa/GPS" width="200"/>  
 
 1. **Mapa navegador do app**  
    - Desmarque essa opção.  
@@ -37,19 +39,18 @@ Na tela de **Configurações**, localize a seção **Funções Mapa/GPS**. Você
 ---
 
 ### 3. Escolha o app de navegação
-<img src="https://github.com/user-attachments/assets/031d93e5-48a0-478a-b5e0-40d3f4939ffc" alt="Escolher mapa" width="200"/>
 
 Na janela que abrir, selecione o aplicativo que você já tem instalado e prefere usar:  
 - **Waze**  
 - **Google Maps**  
 - (ou outro disponível, como HERE WeGo, se você usa)  
 
-Depois é só confirmar.  
+Depois é só confirmar. 
+
+<img src="https://github.com/user-attachments/assets/031d93e5-48a0-478a-b5e0-40d3f4939ffc" alt="Escolher mapa" width="200"/>
 
 ---
 
 ## Pronto!
 Agora seu app CoopAppLocal já está configurado para abrir sempre o mapa que você escolheu, sem travar e sem pedir confirmação a cada corrida. 🚗✨  
-![mapaNavegador](https://github.com/user-attachments/assets/c03c036a-1f00-426c-96c3-756c2d326425)
-![config](https://github.com/user-attachments/assets/24d49956-56ef-4514-9fda-22830234dabf)
-![escolhaWase](https://github.com/user-attachments/assets/031d93e5-48a0-478a-b5e0-40d3f4939ffc)
+
