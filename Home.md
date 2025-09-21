@@ -5,7 +5,7 @@
 [Seja bem-vindo](Seja-bem-vindo)
 
 ## 2. Guia do Motorista
-[Guia do Motorista](Guia-do-Motorista)  
+[Guia do Motorista](https://github.com/CoopAppLocal/Home/wiki/2-%E2%80%90-Guia-do-Motorista)  
 &nbsp;&nbsp;&nbsp;&nbsp;• [2.1 Configuração de Mapas](Configuração-de-Mapas)
 
 ## 3. Guia do Passageiro
