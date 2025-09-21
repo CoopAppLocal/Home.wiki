@@ -18,4 +18,4 @@
 [Perguntas e Respostas](https://github.com/CoopAppLocal/Home/wiki/5-%E2%80%90-Perguntas-e-respostas-frequentes)
 
 ## 6. Regimento
-[Regimento](Regimento)
+[Regimento](https://github.com/CoopAppLocal/Home/wiki/6-%E2%80%90-Regimento-interno)
