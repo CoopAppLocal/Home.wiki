@@ -15,7 +15,7 @@
 [Estatuto](https://github.com/CoopAppLocal/Home/wiki/4-%E2%80%90-Estatuto-da-CoopAppLocal)
 
 ## 5. Perguntas e Respostas
-[Perguntas e Respostas](Perguntas-e-Respostas)
+[Perguntas e Respostas](https://github.com/CoopAppLocal/Home/wiki/5-%E2%80%90-Perguntas-e-respostas-frequentes)
 
 ## 6. Regimento
 [Regimento](Regimento)
