@@ -2,7 +2,7 @@
 # CoopAppLocal - Wiki
 
 ## 1. Seja bem-vindo
-[Seja bem-vindo](https://github.com/CoopAppLocal/Home/wiki/1-%E2%80%90-Seja-bem-vindo!-CoopAppLocal)
+[##1. Seja bem-vindo](https://github.com/CoopAppLocal/Home/wiki/1-%E2%80%90-Seja-bem-vindo!-CoopAppLocal)
 
 ## 2. Guia do Motorista
 [2. Guia do Motorista](https://github.com/CoopAppLocal/Home/wiki/2-%E2%80%90-Guia-do-Motorista)  
