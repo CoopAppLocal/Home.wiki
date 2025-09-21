@@ -12,7 +12,7 @@
 [Guia do Passageiro](https://github.com/CoopAppLocal/Home/wiki/3-%E2%80%90-Guia-do-Passageiro)
 
 ## 4. Estatuto
-[Estatuto](Estatuto)
+[Estatuto](https://github.com/CoopAppLocal/Home/wiki/4-%E2%80%90-Estatuto-da-CoopAppLocal)
 
 ## 5. Perguntas e Respostas
 [Perguntas e Respostas](Perguntas-e-Respostas)
