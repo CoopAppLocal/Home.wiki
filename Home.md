@@ -6,7 +6,7 @@
 
 ## 2. Guia do Motorista
 [Guia do Motorista](https://github.com/CoopAppLocal/Home/wiki/2-%E2%80%90-Guia-do-Motorista)  
-&nbsp;&nbsp;&nbsp;&nbsp;• [2.1 Configuração de Mapas](Configuração-de-Mapas)
+&nbsp;&nbsp;&nbsp;&nbsp;• [2.1 Configuração de Mapas](https://github.com/CoopAppLocal/Home/wiki/2%E2%80%901-Configura%C3%A7%C3%A3o-de-mapas)
 
 ## 3. Guia do Passageiro
 [Guia do Passageiro](Guia-do-Passageiro)
