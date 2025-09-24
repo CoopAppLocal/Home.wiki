@@ -12,7 +12,7 @@
 <h2><strong>PLANOS DE ADESÕES PARA A COOPERATIVA</strong></h2>
 
   <p>
-    PIX para o CNPJ 60.026.174.0001-55.<br/>
+    PIX para o CNPJ 60.026.174/0001-55.<br/>
     Cooperativa de Transporte Individual LTDA.<br/>
     Banco: Mercado Pago.
   </p>
