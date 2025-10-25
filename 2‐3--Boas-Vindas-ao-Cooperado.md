@@ -24,9 +24,11 @@
   <p>O passageiro vai ficar irritado, porque <strong>ele tinha o dinheiro</strong> e <strong>você não estava preparado</strong>, <strong>vai reclamar de você ao suporte da cooperativa, e nós vamos tomar providências.</strong></p>
 
   <p>No aplicativo dos concorrentes, você pode “passar pra próxima” e fica tudo bem.<br>
-  Mas <strong>na cooperativa não é assim</strong>.<strong>Na cooperativa não existe o passageiro pagar na próxima</strong>.</p>
+  Mas <strong>na cooperativa não é assim</strong>.<strong> Na cooperativa não existe o passageiro pagar na próxima</strong>.</p>
 
   <ul>
+
+<li>O passageiro ficará bloqueado e certamente irá reclamar de você no suporte</li>
     <li>Você vai receber <strong>uma advertência</strong>.</li>
     <li>Na segunda advertência, o caso é <strong>mais sério</strong>.</li>
     <li>Na terceira, você pode ser <strong>bloqueado temporariamente</strong> e até <strong>eliminado da cooperativa</strong>.</li>
