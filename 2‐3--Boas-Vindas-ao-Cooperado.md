@@ -1,5 +1,5 @@
 
-<h1>Boas-vindas ao Cooperado</h1>
+
 
 <p>📞 <strong>Suporte oficial CoopAppLocal:</strong> <span class="phone">(53) 99990-6765</span></p>
 
