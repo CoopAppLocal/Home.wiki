@@ -18,8 +18,15 @@
   </p>
 
   <p><strong>R$600 de subscrição + R$100 fixos de taxa de manutenção mensal</strong></p>
-ou 3xR$200 ou 4xR$150 ou R$100+10xR$50
+<p>
+</p>
+<p><strong>ou 3xR$200 ou 4xR$150 ou R$100+10xR$50</strong></p>
   <p>
+
+<p>
+</p>
+<p>
+</p>
     1º plano: PIX de R$600,00 à vista na adesão, mais R$100 fixos a partir dos próximos meses de taxa de manutenção.<br/>
     2º plano: PIX de R$200,00 na adesão, no próximo mês penúltima parcela de R$200,00 + R$100 de taxa de manutenção. No terceiro mês R$200 +R$100 de taxa de manutenção. Nos meses seguintes apenas R$100 de taxa de manutenção.<br/>
     3º plano: PIX de R$150,00 na adesão, mais 3 parcelas de R$150,00 + R$100 fixos por mês. Após apenas R$100 por mês como taxa de manutenção.<br/>
