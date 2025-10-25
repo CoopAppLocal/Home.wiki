@@ -49,7 +49,7 @@
 
   <!-- ====== INÍCIO DO HTML ORIGINAL QUE VOCÊ ENVIOU (SEM NENHUMA ALTERAÇÃO) ====== -->
 
-  <h2>Parte 1 – Opções de Pagamento da Joia ou Subscrição (R$ 600,00)</h2>
+  <h2>Parte 1 – Opções de Pagamento da Integralização (R$ 600,00)</h2>
 
   <table style="border-collapse: collapse; width: 60%;" border="1" cellpadding="6">
     <thead>
