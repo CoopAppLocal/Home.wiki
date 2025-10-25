@@ -58,10 +58,10 @@
     <li><strong>PIX direto:</strong> Você pode fazer o troco enviando o valor diretamente do <strong>seu banco para o passageiro via PIX</strong>.<br>
     Exemplo: a corrida deu R$20, o passageiro te deu uma nota de R$50 — envie R$30 por PIX e <strong>resolvido o problema</strong>.</li>
     <li><strong>Saldo na cooperativa:</strong> Outra alternativa é usar o <strong>saldo da cooperativa</strong>.<br>
-    Se o passageiro te pagou R$50 numa corrida de R$20, e você deve R$30 de troco, é <strong>obrigatório que você tenha saldo de pelo menos R$30 na cooperativa</strong>. <strong> Se você não tiver saldo suficiente não poderá resolver deste jeito</strong><br>
+    Se o passageiro te pagou R$50 numa corrida de R$20, e você deve R$30 de troco, é <strong>obrigatório que você tenha saldo de pelo menos R$30 na cooperativa</strong>. <br>
     Nesse caso, você pode oferecer ao passageiro a opção de <strong>receber os R$30 em saldo CoopAppLocal</strong>.<br>
     Esse saldo ficará <strong>disponível no aplicativo do passageiro</strong> para ele usar <strong>na próxima corrida</strong>, pagando em saldo ao invés de dinheiro.<br>
-    Ele poderá usar <strong>quando quiser e do jeito que quiser</strong>.</li>
+    Ele poderá usar <strong>quando quiser e do jeito que quiser</strong>.<p></li><strong> Se você não tiver saldo suficiente não poderá resolver deste jeito</strong></p>
   </ol>
 
   <p>Essas são as <strong>únicas alternativas oficiais</strong> para resolver a falta de troco.</p>
