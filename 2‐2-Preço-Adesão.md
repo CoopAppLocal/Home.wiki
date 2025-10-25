@@ -67,13 +67,7 @@
     </tbody>
   </table>
 
-  <h3>Descrição da Parte 1</h3>
-  <ol>
-    <li><strong>Opção 1 – À vista</strong>: Pagamento único de <strong>joia ou subscrição (R$ 600,00)</strong>.</li>
-    <li><strong>Opção 2 – Parcelado em 3 vezes</strong>: Pagamento em <strong>3 parcelas de R$ 200,00</strong>.</li>
-    <li><strong>Opção 3 – Parcelado em 4 vezes</strong>: Pagamento em <strong>4 parcelas de R$ 150,00</strong>.</li>
-    <li><strong>Opção 4 – Entrada + Parcelamento</strong>: Pagamento de <strong>R$ 100,00 de entrada + 10 parcelas de R$ 50,00</strong>.</li>
-  </ol>
+  
 
   <hr/>
 
@@ -141,14 +135,7 @@
     </tbody>
   </table>
 
-  <h3>Descrição das opções em meses</h3>
-  <p><em>(valores acima já incluem a taxa de manutenção fixa de R$100 mensais)</em></p>
-  <ol>
-    <li><strong>Linha 1 – à vista</strong>: <strong>Valor inicial de R$600 </strong>, depois <strong>parcelas mensais de R$100 a partir de outubro</strong>.</li>
-    <li><strong>Linha 2 – x3 R$200</strong>: aparecem <strong>três parcelas de R$200</strong>; meses: <strong>meses seguintes R$200+R$100</strong>, <strong>outubro R$200+R$100</strong>, <strong>novembro R$200+R$100</strong>. <strong>A partir de dezembro, R$100 de prestação</strong>, e segue assim nos meses seguintes.</li>
-    <li><strong>Linha 3 – X4 R$150</strong>: <strong>quatro parcelas de R$150</strong>; meses: <strong>setembro a dezembro R$150+R$100</strong>. <strong>A partir de janeiro, R$100 por mês</strong>, seguindo igual em fevereiro e março.</li>
-    <li><strong>Linha 4 – 1X R$100 + 10x R$50</strong>: <strong>setembro: R$100+R$100</strong>; <strong>de outubro em diante: R$50+R$100</strong> todo mês, até completar as <strong>10 parcelas de R$50 (outubro/2025 até julho/2026)</strong>. <strong>A partir de agosto/2026, a joia estará quitada e você passará a pagar apenas R$100</strong>.</li>
-  </ol>
+  
 
   <hr/>
 
