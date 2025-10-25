@@ -40,7 +40,9 @@ Na tela de **Configurações**, localize a seção **Funções Mapa/GPS**. Você
 
 ### 3. Escolha o app de navegação
 
-Na janela que abrir, selecione o aplicativo que você já tem instalado e prefere usar:  
+Na janela que abrir, selecione o aplicativo que você já tem instalado e prefere usar:
+**obs.: Tanto Waze como Google Maps somente irão funcionar se você os baixou, configurou e possui uma conta ativa**
+  
 - **Waze**  
 - **Google Maps**  
 - (ou outro disponível, como HERE WeGo, se você usa)  
