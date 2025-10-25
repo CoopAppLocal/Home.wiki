@@ -92,7 +92,7 @@ Rua Major Cícero de Góes Monteiro, 981, **Centro, Pelotas/RS**.
 🎉 Seja muito bem-vindo à **CoopAppLocal**!  
 Aqui começa sua jornada como cooperado, com todo o suporte e transparência que você merece.
 
-👉 Em breve, você poderá acessar o link oficial de **Boas-vindas ao Motorista Cooperado**, disponível no nosso **GitHub da CoopAppLocal**, onde encontrará instruções, vídeos e orientações para começar com o pé direito.
+👉 Você pode acessar o link oficial de **Boas-vindas ao Motorista Cooperado**, disponível no nosso [**Boas Vindas Motorista Cooperado**](https://github.com/CoopAppLocal/Home/wiki/2%E2%80%903--Boas-Vindas-ao-Cooperado), onde encontrará instruções, vídeos e orientações para começar com o pé direito.
 
 ---
 
