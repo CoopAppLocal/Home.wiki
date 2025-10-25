@@ -1,37 +1,100 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Guia do Motorista CoopAppLocal</title>
-  <meta name="description" content="Guia do Motorista CoopAppLocal — adesão, cadastro, benefícios, boas práticas, ganhos, direitos e deveres, canais de suporte e boas-vindas.">
-  <style>
-    :root{
-      --bg:#0b0d10;
-      --card:#111418;
-      --muted:#cbd5e1;
-      --text:#e5e7eb;
-      --brand:#22c55e;
-      --brand-2:#06b6d4;
-      --accent:#f59e0b;
-      --border:#1f2937;
-      --link:#60a5fa;
-      --danger:#ef4444;
-    }
-    *{box-sizing:border-box}
-    html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif;line-height:1.6}
-    a{color:var(--link);text-decoration:none}
-    a:hover{text-decoration:underline}
-    .container{max-width:900px;margin:48px auto;padding:0 20px}
-    .title{
-      font-size:clamp(28px,4vw,40px);
-      font-weight:800;
-      letter-spacing:0.3px;
-      display:flex;align-items:center;gap:12px;
-      margin:0 0 8px 0;
-    }
-    .subtitle{margin:0 0 24px 0;color:var(--muted)}
-    .pill{display:inline-flex;align-items:center;gap:8px;background:#0f172a;border:1px solid var(--border);padding:6px 12px;border-radius:999px;font-size:13px;color:var(--muted)}
-    .card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:24px;margin:18px 0;box-shadow:0 6px 24px rgba(0,0,0,.25)}
-    .h2{display:flex;gap:12px;align-items:center;margin:0 0 8px 0;font-size:clamp(20px,2.6vw,26px)}
-    .badge{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;font-weight:800;color:#001b0f;box-shadow:0 4px 10px rgba(0,0
+# 🛠️ Guia do Motorista CoopAppLocal
+
+Este guia foi criado para orientar os motoristas cooperados da **CoopAppLocal**. Aqui você encontra tudo o que precisa saber para rodar com a gente e aproveitar ao máximo os benefícios de ser parte da cooperativa.
+
+---
+
+## 1️⃣ Como fazer sua adesão à cooperativa
+
+Antes de tudo, é **imprescindível realizar sua adesão oficial** para se tornar cooperado da CoopAppLocal.
+
+Acesse o link abaixo e **entre para a cooperativa através de PIX**, que funciona como **sua assinatura eletrônica**, demonstrando que você **concorda com o Estatuto e com o Regimento Interno** da cooperativa:
+
+👉 **[Adesão – CoopAppLocal](https://github.com/CoopAppLocal/Home/wiki/2%E2%80%902-Pre%C3%A7o-Ades%C3%A3o)**
+
+> ⚠️ **Atenção:** só existe **um PIX oficial**, e ele é **exclusivamente para o CNPJ da cooperativa**.
+> - Não existe PIX por e-mail.
+> - Não existe PIX por celular.
+> - **Não aceitamos pagamentos em dinheiro.**
+> - O **único PIX válido** é o **CNPJ: 60.026.174/0001-55**.
+
+Após realizar o PIX, **entre em contato conosco através do nosso WhatsApp oficial** (📞 **(53) 99990-6765**) para seguir com o seu cadastro.  
+Em seguida, **baixe o aplicativo CoopAppLocal** na loja do seu celular (Android) e complete seu cadastro no app.
+
+---
+
+## 2️⃣ Como se tornar cooperado
+
+Baixe o aplicativo digitando: **CoopAppLocal** na lojinha do seu celular, sistema operacional **Android**.  
+> ⚠️ Não temos versão iOS.
+
+Preencha o cadastro no app e apresente os documentos obrigatórios:
+
+- **CNH com EAR** (Exerce Atividade Remunerada)
+- **CRLV atualizado** do veículo
+- **Comprovante de residência**
+
+Após aprovação, participe da **reunião de integração com os novos cooperados**.
+
+---
+
+## 3️⃣ Benefícios de ser motorista CoopAppLocal
+
+- **Taxa reduzida:** maior parte do valor da corrida fica com você.
+- **Voz ativa:** participe das assembleias e tenha voto nas decisões da cooperativa.
+- **Suporte próximo:** atendimento humano e local, sem burocracia.
+- **Transparência:** acesso claro a relatórios e resultados da cooperativa.
+
+---
+
+## 4️⃣ Boas práticas ao dirigir
+
+- Mantenha o carro limpo e em boas condições.
+- Trate os passageiros com respeito e cordialidade.
+- Use sempre o cinto de segurança e oriente o passageiro a usar também.
+- Evite discussões; qualquer problema deve ser reportado pelo app.
+- Siga as leis de trânsito — segurança vem sempre em primeiro lugar.
+
+---
+
+## 5️⃣ Como aumentar seus ganhos
+
+- Ative o app nos horários de maior demanda (picos da manhã, almoço e fim de tarde).
+- Aproveite corridas em áreas estratégicas da cidade.
+- Mantenha uma boa avaliação para atrair mais passageiros.
+- Participe das campanhas e incentivos lançados pela cooperativa.
+
+---
+
+## 6️⃣ Direitos e deveres do cooperado
+
+**Direitos:** participar das assembleias, receber informações transparentes, ser ouvido nas decisões.
+
+**Deveres:** cumprir as regras da cooperativa, zelar pelo bom atendimento, manter documentos e veículo em dia.
+
+---
+
+## 7️⃣ Canais de suporte
+
+📞 **Telefone da cooperativa e WhatsApp:** (53) 99990-6765
+
+📧 **E-mail:** sac@coopapplocal.com.br
+
+📍 **Ponto de apoio presencial:**  
+Salão de festas da **Lanchonete Tia Rita**,  
+Rua Major Cícero de Góes Monteiro, 981, **Centro, Pelotas/RS**.  
+👉 Entrada pela Rua Barão de Conceição.
+
+---
+
+## 8️⃣ Boas-vindas ao motorista cooperado
+
+🎉 Seja muito bem-vindo à **CoopAppLocal**!  
+Aqui começa sua jornada como cooperado, com todo o suporte e transparência que você merece.
+
+👉 Em breve, você poderá acessar o link oficial de **Boas-vindas ao Motorista Cooperado**, disponível no nosso **GitHub da CoopAppLocal**, onde encontrará instruções, vídeos e orientações para começar com o pé direito.
+
+---
+
+👉 **Esse guia pode ser atualizado sempre que novas regras ou benefícios forem criados.**
+
