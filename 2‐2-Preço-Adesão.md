@@ -78,13 +78,13 @@
       <tr>
         <th style="background-color:#f2f2f2;"><strong>Preço</strong></th>
         <th style="background-color:#f2f2f2;"><strong>Condição</strong></th>
+        <th style="background-color:#f2f2f2;"><strong>Mês 1</strong></th>
         <th style="background-color:#f2f2f2;"><strong>Mês 2</strong></th>
         <th style="background-color:#f2f2f2;"><strong>Mês 3</strong></th>
         <th style="background-color:#f2f2f2;"><strong>Mês 4</strong></th>
         <th style="background-color:#f2f2f2;"><strong>Mês 5</strong></th>
         <th style="background-color:#f2f2f2;"><strong>Mês 6</strong></th>
         <th style="background-color:#f2f2f2;"><strong>Mês 7</strong></th>
-        <th style="background-color:#f2f2f2;"><strong>Mês 8</strong></th>
       </tr>
     </thead>
     <tbody>
@@ -102,10 +102,10 @@
       <tr>
         <td align="center">R$600</td>
         <td align="center">x3 R$200</td>
+        <td align="center">R$200</td>
         <td align="center">R$200+R$100</td>
         <td align="center">R$200+R$100</td>
         <td align="center">R$200+R$100</td>
-        <td align="center">100</td>
         <td align="center">100</td>
         <td align="center">100</td>
         <td align="center">100</td>
@@ -113,18 +113,18 @@
       <tr>
         <td align="center">R$600</td>
         <td align="center">X4 R$150</td>
+        <td align="center">R$150</td>
         <td align="center">R$150+R$100</td>
         <td align="center">R$150+R$100</td>
         <td align="center">R$150+R$100</td>
-        <td align="center">R$150+R$100</td>
-        <td align="center">100</td>
+        <td align="center">R$100</td>
         <td align="center">100</td>
         <td align="center">100</td>
       </tr>
       <tr>
         <td align="center">R$600</td>
         <td align="center">1X R$100+X10 R$50</td>
-        <td align="center">R$100+R$100</td>
+        <td align="center">R$100</td>
         <td align="center">R$50+R$100</td>
         <td align="center">R$50+R$100</td>
         <td align="center">R$50+R$100</td>
