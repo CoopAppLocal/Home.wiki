@@ -1,56 +1,5 @@
 
 
-
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Boas-vindas ao Cooperado - CoopAppLocal</title>
-<style>
-  body {
-    font-family: Arial, Helvetica, sans-serif;
-    line-height: 1.7;
-    background-color: #fdfdfd;
-    color: #222;
-    margin: 40px auto;
-    max-width: 900px;
-  }
-  h1, h2, h3 {
-    color: #004aad;
-  }
-  h1 {
-    text-align: center;
-    margin-bottom: 40px;
-  }
-  a {
-    color: #004aad;
-    text-decoration: none;
-    font-weight: bold;
-  }
-  a:hover {
-    text-decoration: underline;
-  }
-  .phone {
-    font-weight: bold;
-    color: #007b00;
-    font-size: 1.2em;
-  }
-  .section {
-    margin-bottom: 40px;
-  }
-  .emoji {
-    font-size: 1.3em;
-    margin-right: 6px;
-  }
-  ul {
-    margin-top: 10px;
-    margin-bottom: 10px;
-  }
-</style>
-</head>
-<body>
-
 <h1>Boas-vindas ao Cooperado</h1>
 
 <p>📞 <strong>Suporte oficial CoopAppLocal:</strong> <span class="phone">(53) 99990-6765</span></p>
