@@ -92,7 +92,7 @@ Rua Major Cícero de Góes Monteiro, 981, **Centro, Pelotas/RS**.
 🎉 Seja muito bem-vindo à **CoopAppLocal**!  
 Aqui começa sua jornada como cooperado, com todo o suporte e transparência que você merece.
 
-👉 Você pode acessar o link oficial de **Boas-vindas ao Motorista Cooperado**, disponível no nosso [**Boas Vindas Motorista Cooperado**](https://github.com/CoopAppLocal/Home/wiki/2%E2%80%903--Boas-Vindas-ao-Cooperado), onde encontrará instruções, vídeos e orientações para começar com o pé direito.
+👉 Você pode acessar o link oficial de [**Boas Vindas ao Motorista Cooperado**](https://github.com/CoopAppLocal/Home/wiki/2%E2%80%903--Boas-Vindas-ao-Cooperado), onde encontrará instruções e orientações para começar com o pé direito. Não fique on-line sem antes compreender e principalmente configurar o seu aplicativo de motoristas da CoopAppLocal. Pois existem configurações se não estiverem corretamente configuradas você terá sérios problemas já na sua primeira viagem com passageiros. Não faça a sua primeira viagem se não entendeu ou realizou o que estamos solicitando aqui. Entre em contato com o suporte no nosso whatsapp: (53)99990-6765 
 
 ---
 
