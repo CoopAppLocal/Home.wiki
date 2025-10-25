@@ -105,10 +105,10 @@
         <td align="center">R$200</td>
         <td align="center">R$200+R$100</td>
         <td align="center">R$200+R$100</td>
-        <td align="center">R$200+R$100</td>
-        <td align="center">100</td>
-        <td align="center">100</td>
-        <td align="center">100</td>
+        <td align="center">R$100</td>
+        <td align="center">R$100</td>
+        <td align="center">R$100</td>
+        <td align="center">R$100</td>
       </tr>
       <tr>
         <td align="center">R$600</td>
@@ -118,8 +118,8 @@
         <td align="center">R$150+R$100</td>
         <td align="center">R$150+R$100</td>
         <td align="center">R$100</td>
-        <td align="center">100</td>
-        <td align="center">100</td>
+        <td align="center">R$100</td>
+        <td align="center">R$100</td>
       </tr>
       <tr>
         <td align="center">R$600</td>
