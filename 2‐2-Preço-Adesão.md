@@ -10,6 +10,12 @@
   <!-- ====== BLOCO INICIAL (TEXTO EM HTML QUE DEVE VIR ANTES DO SEU HTML) ====== -->
 
 <h2><strong>PLANOS DE ADESÕES PARA A COOPERATIVA</strong></h2>
+<p>
+</p>
+<h2><strong>TODOS OS PLANOS SÃO VITALÍCIOS, DEPOIS PAGA SOMENTE A TAXA DE MANUTENÇÃO MENSAL</strong></h2>
+
+<p>
+</p>
 
   <p>
     PIX para o CNPJ 60.026.174/0001-55.<br/>
@@ -28,9 +34,9 @@
 <p>
 </p>
     1º plano: PIX de R$600,00 à vista na adesão, mais R$100 fixos a partir dos próximos meses de taxa de manutenção.<br/>
-    2º plano: PIX de R$200,00 na adesão, no próximo mês penúltima parcela de R$200,00 + R$100 de taxa de manutenção. No terceiro mês R$200 +R$100 de taxa de manutenção. Nos meses seguintes apenas R$100 de taxa de manutenção.<br/>
+    2º plano: PIX de R$200,00 na adesão, no próximo mês parcela de R$200,00 + R$100 de taxa de manutenção. No terceiro mês R$200 +R$100 de taxa de manutenção. Nos meses seguintes apenas R$100 de taxa de manutenção.<br/>
     3º plano: PIX de R$150,00 na adesão, mais 3 parcelas de R$150,00 + R$100 fixos por mês. Após apenas R$100 por mês como taxa de manutenção.<br/>
-    4º plano: PIX de R$100,00 na adesão, mais 10 parcelas de R$50,00 + R$100 fixos por mês. Ao término do décimo mês apenas R$100 mensais como taxa de manutenção.
+    4º plano: PIX de R$100,00 na adesão, mais 10 parcelas de R$50,00 + R$100 fixos por mês de taxa de manutenção. Ao término do décimo mês apenas R$100 mensais como taxa de manutenção.
   </p>
 
   <p>
