@@ -22,3 +22,5 @@ https://github.com/CoopAppLocal/Home/wiki/2%E2%80%903--Boas-Vindas-ao-Cooperado)
 
 ## 6. Regimento Interno da CoopAppLocal
 [6. Regimento Interno](https://github.com/CoopAppLocal/Home/wiki/6-%E2%80%90-Regimento-interno)
+[6.1 Continuação do Regimento Interno - Ética](https://github.com/CoopAppLocal/Home/wiki/6-%E2%80%90-Regimento-interno)
+
