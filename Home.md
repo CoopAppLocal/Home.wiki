@@ -27,3 +27,7 @@ https://github.com/CoopAppLocal/Home/wiki/2%E2%80%903--Boas-Vindas-ao-Cooperado)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 [6.3 Continuação do Regimento Interno - SABOTAGEM](https://github.com/CoopAppLocal/Home/wiki/6.1-Continua%C3%A7%C3%A3o-do-Regimento-Interno-%E2%80%90-%C3%89tica)
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+[6.4 Continuação do Regimento Interno - CANCELAMENTO](https://github.com/CoopAppLocal/Home/wiki/6.1-Continua%C3%A7%C3%A3o-do-Regimento-Interno-%E2%80%90-%C3%89tica)
