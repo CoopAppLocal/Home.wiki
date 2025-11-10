@@ -21,7 +21,7 @@ https://github.com/CoopAppLocal/Home/wiki/2%E2%80%903--Boas-Vindas-ao-Cooperado)
 [5. Perguntas e Respostas](https://github.com/CoopAppLocal/Home/wiki/5-%E2%80%90-Perguntas-e-respostas-frequentes)
 
 ## 6. Regimento Interno da CoopAppLocal
-[6. Regimento Interno](https://github.com/CoopAppLocal/Home/wiki/6-%E2%80%90-Regimento-interno)
-[6.1 Continuação do Regimento Interno - Ética](https://github.com/CoopAppLocal/Home/wiki/6.1-Continua%C3%A7%C3%A3o-do-Regimento-Interno-%E2%80%90-%C3%89tica)
+[6. Regimento Interno](https://github.com/CoopAppLocal/Home/wiki/6-%E2%80%90-Regimento-interno)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+[6.1 Continuação do Regimento Interno - Ética](https://github.com/CoopAppLocal/Home/wiki/6.1-Continua%C3%A7%C3%A3o-do-Regimento-Interno-%E2%80%90-%C3%89tica)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 [6.2 Continuação do Regimento Interno - On-line](https://github.com/CoopAppLocal/Home/wiki/6.1-Continua%C3%A7%C3%A3o-do-Regimento-Interno-%E2%80%90-%C3%89tica)
 
