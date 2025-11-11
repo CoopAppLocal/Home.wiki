@@ -33,4 +33,4 @@ https://github.com/CoopAppLocal/Home/wiki/2%E2%80%903--Boas-Vindas-ao-Cooperado)
 
 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[6.3 Regimento Interno - Obrigatoriedade de ficar on-line](https://github.com/CoopAppLocal/Home/wiki/6.4-regimento-interno-%E2%80%90-On%E2%80%90line)
+[6.4 Regimento Interno - Obrigatoriedade de ficar on-line](https://github.com/CoopAppLocal/Home/wiki/6.4-regimento-interno-%E2%80%90-On%E2%80%90line)
