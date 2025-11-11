@@ -32,4 +32,7 @@ https://github.com/CoopAppLocal/Home/wiki/2%E2%80%903--Boas-Vindas-ao-Cooperado)
 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 [6.4 Regimento Interno - obrigação de ficar on-line](https://github.com/CoopAppLocal/Home/wiki/6.4-regimento-interno-%E2%80%90-On%E2%80%90line)
-
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+[6.4 Regimento Interno - CANCELAMENTO](
+https://github.com/CoopAppLocal/Home/wiki/6.5-Regimento-interno-CANCELAMENTO)
