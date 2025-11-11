@@ -31,5 +31,5 @@ https://github.com/CoopAppLocal/Home/wiki/2%E2%80%903--Boas-Vindas-ao-Cooperado)
 [6.3 Continuação do Regimento Interno - SABOTAGEM](https://github.com/CoopAppLocal/Home/wiki/6.3-Regimento-interno-SABOTAGEM)
 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[6.4 Regimento Interno - obrigação de ficar on=line](https://github.com/CoopAppLocal/Home/wiki/6.3-Regimento-interno-SABOTAGEM)
+[6.4 Regimento Interno - obrigação de ficar on-line](https://github.com/CoopAppLocal/Home/wiki/6.4-regimento-interno-%E2%80%90-On%E2%80%90line)
 
