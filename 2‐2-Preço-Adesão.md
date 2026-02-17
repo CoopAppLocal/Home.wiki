@@ -23,7 +23,7 @@
     Banco: Mercado Pago.
   </p>
 
-  <p><strong>R$600 de Integralização + R$100 fixos de taxa de manutenção mensal</strong></p>
+  <p><strong>R$600 de Integralização + R$100 fixos de taxa de manutenção mensal. A taxa de manutenção é referente ao valor do salario mínimo.  Atualmente em R$1518,00</strong></p>
 <p>
 </p>
 <p><strong>ou 3xR$200 ou 4xR$150 ou R$100+10xR$50</strong></p>
